@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "91914207220",
+    "project_id": "battle-troops",
+    "storage_bucket": "battle-troops.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:91914207220:android:dd56b0c0cb69ea3e2a03a1",
+        "android_client_info": {
+          "package_name": "com.skillpoint.battletroops"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlMVaezH_B3cOtzMfvmcWN5K9EMKBiYkk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
